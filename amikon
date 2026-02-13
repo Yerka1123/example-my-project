@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine Landing 💖</title>
+
+
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Comic Sans MS', cursive, Arial, sans-serif;}
+body{height:100vh;display:flex;justify-content:center;align-items:center;background: linear-gradient(135deg,#ffd6e7,#ffc0cb,#ffe4ec,#ffd1dc);overflow:hidden;position: relative;}
+.container{text-align:center;z-index:10;padding:20px;transition: opacity 1s ease;}
+h1,h2,h3{font-weight:bold;text-shadow:0 10px 25px rgba(255,0,120,0.3);}
+h1{ font-size:3.5rem; color:#ff3f81; margin-bottom:50px; }
+.buttons{display:flex;gap:35px;justify-content:center;flex-wrap: wrap; margin-top: 20px;}
+button{border:none;cursor:pointer;border-radius:50px;font-size:22px;transition: all 0.3s ease;position: relative;}
+button:hover{ animation:wiggle 0.5s ease-in-out;}
+@keyframes wiggle{0% { transform:rotate(0deg); }25% { transform:rotate(-5deg); }50% { transform:rotate(5deg); }75% { transform:rotate(-5deg); }100% { transform:rotate(0deg); }}
+.yes{padding:20px 55px;background:linear-gradient(45deg,#ff6bb7,#ff85a2);color:white;box-shadow:0 12px 30px rgba(255,0,100,0.35);}
+.no{padding:18px 45px;background:white;color:#ff4d88;box-shadow:0 10px 25px rgba(0,0,0,0.12);}
+.tell{padding:18px 50px;background:linear-gradient(45deg,#ffb6c1,#ff69b4);color:white;box-shadow:0 10px 25px rgba(255,0,100,0.3);margin-top: 30px;}
+.decor{position:absolute;pointer-events:none;animation:floatUp linear forwards;z-index:20;}
+@keyframes floatUp{from{ transform:translateY(0) scale(1); opacity:1; }to{ transform:translateY(-110vh) scale(0.5); opacity:0; }}
+.page2, .page3, .page4{position:fixed;top:0;left:0;width:100%;height:100%;display:flex;justify-content:center;align-items:center;flex-direction:column;background: linear-gradient(135deg,#ffe4ec,#ffd6e7,#ffc0cb);opacity:0;pointer-events:none;transition:1s ease;text-align:center;z-index:5;}
+.page2.show, .page3.show, .page4.show{opacity:1;pointer-events:auto;}
+.page2 h2, .page3 h2, .page4 h2{font-size:3.5rem;color:#ff2f75;animation:pop 1s ease;}
+.page2 p, .page3 p, .page4 p{margin-top:20px;font-size:1.8rem;color:#ff4d88;animation:pop 1.5s ease;}
+@keyframes pop{0%{ transform:scale(0.5); opacity:0 }100%{ transform:scale(1); opacity:1 }}
+.teddy{position:absolute;bottom:10px;right:10px;font-size:400px;animation:bounce 8s infinite alternate;z-index:10;top: 450px;}
+.teddy-left{position:absolute;bottom:10px;left:10px;font-size:400px;animation:bounce 8s infinite alternate;z-index:10;top: 450px;}
+@keyframes bounce{from{ transform:translateY(0) }to{ transform:translateY(-20px) }}
+.floating-text {animation: floatText 3s ease-in-out infinite alternate; font-size:2rem; line-height:2.2rem; text-align:center;}
+@keyframes floatText {0% { transform: translateY(0px) rotate(0deg); } 50% { transform: translateY(-10px) rotate(-1deg); } 100% { transform: translateY(0px) rotate(0deg); }}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div class="container" id="page1">
+    <h1>Dear amikon, will you be my Valentine? 💖✨</h1>
+    <div class="buttons">
+        <button class="yes" onclick="goPage2()">YES 💕</button>
+        <button class="no" id="noBtn">NO 😢</button>
+    </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page2" id="page2">
+    <h2>Happy Valentine's Day Bbe 💖✨🌸</h2>
+    <p>Tattym, from the moment I randomly texted you, my world has been brighter, sweeter, and full of love.<br>
+        I love you forever. Supper sorry bbe this is all I can do right now, I'm broke but my feelings are real. <br>
+        Thank you for being you 💕💌</p>
+    <button class="tell" onclick="goPage3()">Can I tell you something? 💌</button>
+    <div class="teddy">🧸</div>
+    <div class="teddy-left">🧸</div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page3" id="page3">
+    <h2>Would you be my girlfriend? 💕</h2>
+    <div class="buttons">
+        <button class="yes" id="yesPage3" onclick="goPage4()">YES 💕</button>
+        <button class="no" id="noBtnPage3">NO 😢</button>
+    </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page4" id="page4">
+    <h2 class="floating-text">🎉💖 You are officially Yerka's girlfriend! 💖🎉</h2>
+    <p class="floating-text">
+        Bbeeee 💕🥰, from the very first moment I met you 🌸, my world became sparkly ✨, sweet 🍓, and full of love 💌💖!<br>
+        Every time I see your smile 😍, my heart goes 💗💗💗 and I feel so lucky 🌟💫.<br>
+        You make even the simplest days magical ✨🌸, and every moment with you is a dream come true 🥰💖.<br><br>
+
+        I promise to always make you laugh 😂, hug you tight 🤗, and remind you how special and loved you are 🌹💌.<br>
+        You are my sunshine ☀️, sparkling star 🌟, my favorite person 💫💞.<br>
+        Even when I’m far away, you’re in my heart ❤️💖 thinking about you 🥺💗✨.<br><br>
+
+        Thank you for saying YES 💕🎉 and letting me be yours 🧸💖.<br>
+        I can’t wait to make cute memories together 🏞️🌸, go on silly adventures 🌈🍦, and fill our days with love 💌✨💖.<br>
+        You are my cuddle buddy 🧸, secret-keeper 🤫, partner-in-crime 🫶, and literally my everything 💞💫💖.<br><br>
+
+        Bbe, I love you more than words 😍💌💗💫💖, and I promise to always be here, make you smile, and cherish every moment 🌸✨⭐💖.<br>
+        You are my forever 💕, my heart ❤️, my love 💖, my dream come true 🌟💖💗💌💫!<br><br>
+
+        🌸💖🌟✨ welcome to your dave's life 🧸🍓🌈💌🎶💫💖💗
+    </p>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+const noBtnPage3 = document.getElementById("noBtnPage3");
+const yesPage3 = document.getElementById("yesPage3");
+const page1 = document.getElementById("page1");
+const page2 = document.getElementById("page2");
+const page3 = document.getElementById("page3");
+const page4 = document.getElementById("page4");
+let yesSize = 1;
+
+function moveNo(e){
+    const x = Math.random() * (window.innerWidth - 120);
+    const y = Math.random() * (window.innerHeight - 60);
+    e.target.style.position='absolute';
+    e.target.style.left = x+'px';
+    e.target.style.top = y+'px';
+}
+
+// PAGE 1 NO BUTTON
+noBtn.addEventListener('mouseover', moveNo);
+noBtn.addEventListener('click', moveNo);
+
+// PAGE 3 NO BUTTON
+noBtnPage3.addEventListener('mouseover', function(e){
+    moveNo(e); 
+    yesSize+=0.3; 
+    yesPage3.style.transform=`scale(${yesSize})`; 
+    if(yesSize>12) yesSize=12;
+});
+noBtnPage3.addEventListener('click', function(e){
+    moveNo(e); 
+    yesSize+=0.3; 
+    yesPage3.style.transform=`scale(${yesSize})`; 
+    if(yesSize>12) yesSize=12;
+});
+
+// PAGE TRANSITIONS
+function goPage2(){page1.style.opacity='0';setTimeout(()=>{page1.style.display='none';page2.classList.add('show');},1000);}
+function goPage3(){page2.style.opacity='0';setTimeout(()=>{page2.style.display='none';page3.classList.add('show');},1000);}
+function goPage4(){page3.style.opacity='0';setTimeout(()=>{page3.style.display='none';page4.classList.add('show');},1000);}
+
+// FLOATING DECOR
+function createDecor(symbol){
+    const el=document.createElement('div');
+    el.classList.add('decor');
+    el.innerHTML=symbol;
+    el.style.left=Math.random()*window.innerWidth+'px';
+    el.style.top=window.innerHeight+'px';
+    el.style.fontSize=(20+Math.random()*35)+'px';
+    el.style.animationDuration=(4+Math.random()*4)+'s';
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),8000);
+}
+
+// Floating hearts, sparkles, emojis
+setInterval(()=>createDecor('💖'),400);
+setInterval(()=>createDecor('✨'),700);
+setInterval(()=>createDecor('⭐'),1000);
+setInterval(()=>createDecor('💗'),900);
+</script>
+
+</body>
+</html>
